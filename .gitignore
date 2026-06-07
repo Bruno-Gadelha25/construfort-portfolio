@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.output/
+
+# Vercel local metadata
+.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+.tmp*/
+.cache/
+coverage/
+playwright-report/
+test-results/
+
+# Credentials and tokens
+auth.json
+.npmrc
+.yarnrc
+.yarnrc.yml
+*token*
+*secret*
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
