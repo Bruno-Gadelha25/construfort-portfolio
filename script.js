@@ -1,8 +1,9 @@
-const WHATSAPP_NUMBER = "5511999999999";
+const WHATSAPP_NUMBER = "5561982762065";
+const TEST_TAG = "[Teste no site de exemplo ConstruFort, feito pela Sites Express] ";
 const DEFAULT_MESSAGE = "Olá, ConstruFort! Quero pedir um orçamento para minha obra.";
 
 const buildWhatsAppUrl = (message = DEFAULT_MESSAGE) => {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(TEST_TAG + message)}`;
 };
 
 const header = document.querySelector("[data-header]");
